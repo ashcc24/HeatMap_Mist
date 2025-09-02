@@ -1,0 +1,17 @@
+[
+  {"name":"Aadhaar Data Leak","year":2018,"records_stolen":1100000000,"org":"UIDAI","lat":28.4126,"lng":76.9190},
+  {"name":"ICMR COVID-19 Data Leak","year":2023,"records_stolen":815000000,"org":"ICMR","lat":28.6139,"lng":77.2090},
+  {"name":"Cyberabad Police Leak","year":2023,"records_stolen":669000000,"org":"Cyberabad Police","lat":17.3871,"lng":78.4917},
+  {"name":"Airtel Data Leak","year":2024,"records_stolen":375000000,"org":"Airtel","lat":28.6139,"lng":77.2090},
+  {"name":"WazirX Breach","year":2024,"records_stolen":230000000,"org":"WazirX","lat":19.0760,"lng":72.8777},
+  {"name":"Domino’s India Breach","year":2021,"records_stolen":180000000,"org":"Domino’s India","lat":19.0896,"lng":72.8656},
+  {"name":"Justdial Data Leak","year":2019,"records_stolen":100000000,"org":"Justdial","lat":19.0760,"lng":72.8777},
+  {"name":"Hathway Data Breach","year":2023,"records_stolen":41500000,"org":"Hathway","lat":12.9716,"lng":77.5946},
+  {"name":"Star Health Data Leak","year":2024,"records_stolen":31000000,"org":"Star Health","lat":13.0827,"lng":80.2707},
+  {"name":"RailYatri Data Breach","year":2022,"records_stolen":30000000,"org":"RailYatri","lat":28.4595,"lng":77.0266},
+  {"name":"BigBasket Breach","year":2020,"records_stolen":20000000,"org":"BigBasket","lat":12.9716,"lng":77.5946},
+  {"name":"Swachhta Platform Hacked","year":2022,"records_stolen":16000000,"org":"Swachh City","lat":28.6139,"lng":77.2090},
+  {"name":"Unacademy Breach","year":2020,"records_stolen":11000000,"org":"Unacademy","lat":12.9716,"lng":77.5946},
+  {"name":"boAt India Breach","year":2023,"records_stolen":7500000,"org":"boAt India","lat":28.4595,"lng":77.0266},
+  {"name":"TN Facial Recognition Breach","year":2023,"records_stolen":6000000,"org":"TN Police Portal","lat":13.0827,"lng":80.2707}
+]

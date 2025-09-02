@@ -1,0 +1,114 @@
+[
+  {
+    "name": "Yahoo Data Breach",
+    "year": 2013,
+    "records_stolen": 3000000000,
+    "org": "Yahoo",
+    "lat": 37.4164,
+    "lng": -122.0253
+  },
+  {
+    "name": "Real Estate Wealth Network Leak",
+    "year": 2023,
+    "records_stolen": 1500000000,
+    "org": "Real Estate Wealth Network",
+    "lat": 40.7128,
+    "lng": -74.0060
+  },
+  {
+    "name": "River City Media Leak",
+    "year": 2017,
+    "records_stolen": 1400000000,
+    "org": "River City Media",
+    "lat": 45.5051,
+    "lng": -122.6750
+  },
+  {
+    "name": "First American Financial Corp Leak",
+    "year": 2019,
+    "records_stolen": 885000000,
+    "org": "First American Financial Corp",
+    "lat": 33.7175,
+    "lng": -117.8311
+  },
+  {
+    "name": "ICMR COVID-19 Data Leak",
+    "year": 2023,
+    "records_stolen": 815000000,
+    "org": "ICMR",
+    "lat": 28.6139,
+    "lng": 77.2090
+  },
+  {
+    "name": "LinkedIn Data Scrape",
+    "year": 2021,
+    "records_stolen": 700000000,
+    "org": "LinkedIn",
+    "lat": 37.4230,
+    "lng": -122.0910
+  },
+  {
+    "name": "Exactis Data Leak",
+    "year": 2018,
+    "records_stolen": 340000000,
+    "org": "Exactis",
+    "lat": 27.9506,
+    "lng": -82.4572
+  },
+  {
+    "name": "Facebook April 2019 Leak",
+    "year": 2019,
+    "records_stolen": 540000000,
+    "org": "Facebook",
+    "lat": 37.4848,
+    "lng": -122.1484
+  },
+  {
+    "name": "Zynga Password Breach",
+    "year": 2019,
+    "records_stolen": 218000000,
+    "org": "Zynga",
+    "lat": 37.7879,
+    "lng": -122.4000
+  },
+  {
+    "name": "Deep Root Analytics Voter Leak",
+    "year": 2017,
+    "records_stolen": 198000000,
+    "org": "Deep Root Analytics",
+    "lat": 38.9072,
+    "lng": -77.0369
+  },
+  {
+    "name": "FriendFinder Networks Breach",
+    "year": 2016,
+    "records_stolen": 412000000,
+    "org": "FriendFinder Networks",
+    "lat": 37.3861,
+    "lng": -122.0839
+  },
+  {
+    "name": "Marriott Starwood Breach",
+    "year": 2018,
+    "records_stolen": 500000000,
+    "org": "Marriott International",
+    "lat": 38.9072,
+    "lng": -77.0369
+  },
+  {
+    "name": "MySpace Breach",
+    "year": 2013,
+    "records_stolen": 360000000,
+    "org": "MySpace",
+    "lat": 34.0522,
+    "lng": -118.2437
+  },
+  {
+    "name": "MOVEit Zero-Day Vulnerability",
+    "year": 2023,
+    "records_stolen": 94000000,
+    "org": "Progress Software",
+    "lat": 42.3601,
+    "lng": -71.0589
+  }
+]
